@@ -1,0 +1,150 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Primitive determinant-chain divisibility and arithmetic bounds",
+    "description": "Primitive integer determinant identities, equal-height all-pairs divisibility including composite moduli, and conditional arithmetic inequalities. Polar geometry, Fourier cancellation, lattice-count reduction and the full nine-point theorem are not formalized.",
+    "authors": [
+      "Zackary Loevseth"
+    ],
+    "responsible_maintainers": [
+      "Zackary Loevseth"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "52C05",
+      "11H06"
+    ]
+  },
+  "sources": [
+    {
+      "title": "A sharp nine-point bound for pseudointegral polygons with one interior lattice point",
+      "authors": [
+        "Zackary Loevseth"
+      ],
+      "type": "other",
+      "location": "Companion manuscript, private draft dated December 2026; not yet assigned a public identifier.",
+      "relationship": "formalizes",
+      "note": "Primitive integer determinant identities, equal-height all-pairs divisibility including composite moduli, and conditional arithmetic inequalities. Polar geometry, Fourier cancellation, lattice-count reduction and the full nine-point theorem are not formalized."
+    }
+  ],
+  "status": {
+    "scope": "Primitive integer determinant identities, equal-height all-pairs divisibility including composite moduli, and conditional arithmetic inequalities. Polar geometry, Fourier cancellation, lattice-count reduction and the full nine-point theorem are not formalized.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "GPT (OpenAI)"
+        ],
+        "framework": "Codex",
+        "tool_setup": "Independent research lanes authored and ported Lean source, checked statement scope, and ran pinned Lean compilation and axiom checks."
+      }
+    ],
+    "notes": "Zackary Loevseth designed the orchestration and verification workflow."
+  },
+  "fidelity": {
+    "divergences": "Polar geometry, Fourier cancellation, lattice-count reduction and the full nine-point theorem are not formalized. Exact hypotheses appear in Challenge and Solution."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewers": [
+      "GPT (OpenAI)"
+    ],
+    "notes": "Independent scoped correspondence review of base statements and direct pinned Lean compiler/axiom checks. Official Palomar comparator and registry review have not occurred."
+  },
+  "alignment": {
+    "statements": [
+      {
+        "source": "Primitive integer determinant identities, equal-height all-pairs divisibility including composite moduli, and conditional arithmetic inequalities.",
+        "lean": "NineBoundary.longEdge",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Primitive integer determinant identities, equal-height all-pairs divisibility including composite moduli, and conditional arithmetic inequalities.",
+        "lean": "NineBoundary.finalContradiction",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Primitive integer determinant identities, equal-height all-pairs divisibility including composite moduli, and conditional arithmetic inequalities.",
+        "lean": "NineBoundary.bothShortImpossible",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Primitive integer determinant identities, equal-height all-pairs divisibility including composite moduli, and conditional arithmetic inequalities.",
+        "lean": "NineBoundary.forceTwoSingleSides",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Primitive integer determinant identities, equal-height all-pairs divisibility including composite moduli, and conditional arithmetic inequalities.",
+        "lean": "NineBoundaryChain.primitive_of_gcd_one",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Primitive integer determinant identities, equal-height all-pairs divisibility including composite moduli, and conditional arithmetic inequalities.",
+        "lean": "NineBoundaryChain.junction_identity",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Primitive integer determinant identities, equal-height all-pairs divisibility including composite moduli, and conditional arithmetic inequalities.",
+        "lean": "NineBoundaryChain.equal_height_dvd",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Primitive integer determinant identities, equal-height all-pairs divisibility including composite moduli, and conditional arithmetic inequalities.",
+        "lean": "NineBoundaryChain.dvd_trans_primitive",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Primitive integer determinant identities, equal-height all-pairs divisibility including composite moduli, and conditional arithmetic inequalities.",
+        "lean": "NineBoundaryChain.all_pairs_dvd",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Primitive integer determinant identities, equal-height all-pairs divisibility including composite moduli, and conditional arithmetic inequalities.",
+        "lean": "NineBoundaryChain.equal_height_chain_dvd",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Primitive integer determinant identities, equal-height all-pairs divisibility including composite moduli, and conditional arithmetic inequalities.",
+        "lean": "NineBoundaryChain.positive_pair_ge_height",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      }
+    ]
+  },
+  "acknowledgements": "Lean 4 and Mathlib."
+}

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "NineBoundary.longEdge",
+    "NineBoundary.finalContradiction",
+    "NineBoundary.bothShortImpossible",
+    "NineBoundary.forceTwoSingleSides",
+    "NineBoundaryChain.primitive_of_gcd_one",
+    "NineBoundaryChain.junction_identity",
+    "NineBoundaryChain.equal_height_dvd",
+    "NineBoundaryChain.dvd_trans_primitive",
+    "NineBoundaryChain.all_pairs_dvd",
+    "NineBoundaryChain.equal_height_chain_dvd",
+    "NineBoundaryChain.positive_pair_ge_height"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
